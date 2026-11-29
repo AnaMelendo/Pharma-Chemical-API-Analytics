@@ -1,0 +1,6 @@
+api_id,api_name,theoretical_yield_pct,min_hplc_purity,max_impurity_ppm,value_eur_kg
+API-101,Atorvastatin Calcium,82.0,99.0,15.0,1450.0
+API-102,Sitagliptin Phosphate,86.5,99.2,10.0,2100.0
+API-103,Dapagliflozin,78.0,98.8,20.0,2850.0
+API-104,Apixaban,80.5,99.1,12.0,3200.0
+API-105,Duloxetine HCl,88.0,99.0,15.0,1180.0

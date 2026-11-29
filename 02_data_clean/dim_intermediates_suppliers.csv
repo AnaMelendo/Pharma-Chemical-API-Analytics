@@ -1,0 +1,7 @@
+intermediate_id,intermediate_name,supplier,country,gmp_audit,lead_time_days
+INT-01,ATS-9 (tert-Butyl diketone),A,Germany,Approved,12
+INT-02,Boc-protected beta-amino acid,B,Spain,Approved,7
+INT-03,Silylated D-gluconolactone,C,Germany,Approved,10
+INT-04,p-Methoxyphenylhydrazone chloride,D,India,Conditional,35
+INT-05,N-Methyl-3-(1-naphthyloxy)propanamine,E,Italy,Approved,14
+INT-06,ATS-9_Alt (tert-Butyl diketone),F,India,Conditional,38

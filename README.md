@@ -1,6 +1,12 @@
 # Pharma-Chemical-API-Analytics
 End-to-end chemical and pharma analytics (Python, SQL, Power BI) on 15,000 simulated API synthesis batches and LIMS quality data to isolate OOS causes.
 
+## Dependencies
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+seaborn==0.13.2
+matplotlib==3.11.2
 
 ## Project Workflow
 

@@ -18,6 +18,19 @@ matplotlib==3.11.2
 
 **4. Statistical Analysis (Python):** Applied Spearman correlation tests per API to check if yield drops were tied to solvent consumption or synthesis duration, ruling out internal plant parameters and pointing to supplier quality.
 
+
+## Power BI Dashboard & Statistical Findings
+
+### 1. API Manufacturing & Quality Control (Page 1)
+![Power BI Executive Overview](<06_PowerBI/API Manufacturing and Quality Control.png>)
+
+### 2. Batch Rejection Cause (Page 2)
+![Power BI OOS Root Cause](<06_PowerBI/Batch Rejection Cause.png>)
+
+### 3. Statistical Process Analysis (Python)
+![Process Parameters by API](05_statistical_results/process_parameters_by_api.png)
+
+
 ## **Conclusions**
 
 • **Supplier Impact (INT-04 & INT-06):** APIs produced with intermediates 04 and 06 (Suppliers D and F) show a sharp drop in yield and very high rejection rates, driven by both failing HPLC purity and high impurity levels.

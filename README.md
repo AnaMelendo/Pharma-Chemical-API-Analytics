@@ -33,7 +33,7 @@ matplotlib==3.11.2
 
 ## **Conclusions**
 
-• **Supplier Impact (INT-04 & INT-06):** APIs produced with intermediates 04 and 06 (Suppliers D and F) show a sharp drop in yield and very high rejection rates, driven by both failing HPLC purity and high impurity levels.
+• **Supplier Impact (INT-04 and INT-06):** APIs produced with intermediates 04 and 06 (Suppliers D and F) show a sharp drop in yield and very high rejection rates, driven by both failing HPLC purity and high impurity levels.
 
 • **The Supplier B Anomaly:** Supplier B (Sitagliptin) maintains optimal yield, yet shows a 41.85% rejection rate. Looking at the lab metrics, this points to issues during purification steps (failing to remove impurities enough to meet its strict specification limits) rather than raw material yield loss.
 
